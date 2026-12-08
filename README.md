@@ -71,7 +71,7 @@ Spielstände werden im `localStorage` des Browsers gespeichert. Sie bleiben auf 
 
 ## 📖 Game Guide
 
-[Open the Klangsplitter 100% Completion Guide](GUIDE.md)
+[Open the Klangsplitter 100% Completion Guide Contains Spoilers](GUIDE.md)
 
 ---
 
