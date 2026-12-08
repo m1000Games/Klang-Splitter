@@ -69,6 +69,10 @@ Reines Vanilla-JavaScript: keine Frameworks, keine Abhängigkeiten. Die einzige 
 
 Spielstände werden im `localStorage` des Browsers gespeichert. Sie bleiben auf diesem Gerät und in diesem Browser. Wenn man die Browserdaten löscht, sind sie weg.
 
+## 📖 Game Guide
+
+[Open the Klangsplitter 100% Completion Guide](GUIDE.md)
+
 ---
 
 <p align="center"><b>Ein Spiel von M1000 Games</b><br>Für einen guten Kollegen. Danke fürs Spielen! 🎶</p>
